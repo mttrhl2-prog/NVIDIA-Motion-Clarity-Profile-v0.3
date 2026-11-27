@@ -21,7 +21,7 @@ Even at approximately 200 FPS on a 280 Hz OLED monitor, the perceived motion cla
 |---|---|
 | CPU | AMD Ryzen 7 9800X3D |
 | GPU | NVIDIA RTX 4070 Ti |
-| Monitor | 280 Hz OLED | Asus XG27AQWMG Variable Refresh Rate Enabled
+| Monitor | 280 Hz OLED Asus XG27AQWMG Variable Refresh Rate Enabled | 
 | NVIDIA driver | 621.40 |
 | NVIDIA Profile Inspector | 3.0.2.3 |
 | Win32PrioritySeparation | 38 decimal / 0x26 hexadecimal |
